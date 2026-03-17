@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #17313B;
+  background: #F5F7FA;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(15, 118, 110, 0.08), transparent 28%),
+    linear-gradient(180deg, #F5F7FA 0%, #EFF4F7 100%);
+}
+
+.card-surface {
+  @apply rounded-[28px] bg-white shadow-card border border-hospital-line/80;
+}
+
+.metric-number {
+  @apply text-3xl font-bold text-hospital-text;
+}

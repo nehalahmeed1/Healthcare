@@ -1,0 +1,9 @@
+{
+  "appId": "com.healthdevice.thermalscanner",
+  "appName": "Thermal Health Scanner",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

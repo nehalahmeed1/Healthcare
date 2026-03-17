@@ -1,0 +1,55 @@
+
+> thermal-health-scanner-backend@1.0.0 dev
+> node --watch src/server.js
+
+Thermal Health Scanner backend listening on port 4000
+Restarting 'src/server.js'
+Thermal Health Scanner backend listening on port 4000
+[0mGET /api/dashboard/summary [32m200[0m 214.072 ms - 100[0m
+[0mGET /api/health [32m200[0m 0.362 ms - 15[0m
+[0mGET /api/dashboard/summary [32m200[0m 281.605 ms - 100[0m
+[0mGET /api/dashboard/summary [36m304[0m 7.573 ms - -[0m
+[0mPOST /api/scans/analyze [32m200[0m 1.035 ms - 102[0m
+[0mPOST /api/scans/analyze [32m200[0m 1.152 ms - 102[0m
+[0mGET /api/patients [32m200[0m 154.813 ms - 2[0m
+[0mGET /api/patients [36m304[0m 1.612 ms - -[0m
+Restarting 'src/server.js'
+Thermal Health Scanner backend listening on port 4000
+[0mGET /api/scans [32m200[0m 144.171 ms - 2[0m
+[0mGET /api/scans [36m304[0m 2.467 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 212.073 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 3.511 ms - -[0m
+[0mPOST /api/scans/analyze [32m200[0m 2.710 ms - 102[0m
+[0mPOST /api/scans/analyze [32m200[0m 0.750 ms - 102[0m
+[0mGET /api/patients [36m304[0m 9.726 ms - -[0m
+[0mGET /api/patients [36m304[0m 1.846 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 7.247 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 3.937 ms - -[0m
+[0mGET /api/scans [36m304[0m 94.626 ms - -[0m
+[0mGET /api/scans [36m304[0m 1.490 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 213.900 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 2.996 ms - -[0m
+[0mPOST /api/scans/analyze [32m200[0m 0.416 ms - 102[0m
+[0mPOST /api/scans/analyze [32m200[0m 0.279 ms - 102[0m
+[0mGET /api/patients [36m304[0m 6.034 ms - -[0m
+[0mGET /api/patients [36m304[0m 2.313 ms - -[0m
+[0mGET /api/scans [36m304[0m 133.584 ms - -[0m
+[0mGET /api/scans [36m304[0m 1.470 ms - -[0m
+[0mGET /api/patients [36m304[0m 2.714 ms - -[0m
+[0mGET /api/patients [36m304[0m 1.789 ms - -[0m
+[0mGET /api/admin/overview [32m200[0m 102.991 ms - 74[0m
+[0mGET /api/admin/overview [32m200[0m 2.605 ms - 74[0m
+[0mGET /api/patients [36m304[0m 1.979 ms - -[0m
+[0mGET /api/patients [36m304[0m 2.290 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 175.524 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 3.590 ms - -[0m
+[0mGET /api/patients [36m304[0m 148.387 ms - -[0m
+[0mGET /api/patients [36m304[0m 1.417 ms - -[0m
+[0mGET /api/scans [36m304[0m 1.622 ms - -[0m
+[0mGET /api/scans [36m304[0m 2.368 ms - -[0m
+[0mPOST /api/scans/analyze [32m200[0m 0.355 ms - 102[0m
+[0mPOST /api/scans/analyze [32m200[0m 0.781 ms - 102[0m
+[0mGET /api/patients [36m304[0m 3.184 ms - -[0m
+[0mGET /api/patients [36m304[0m 1.840 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 191.007 ms - -[0m
+[0mGET /api/dashboard/summary [36m304[0m 5.135 ms - -[0m
